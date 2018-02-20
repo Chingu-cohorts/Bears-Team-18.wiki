@@ -32,7 +32,7 @@ $   git push
 ### Creating a pull request
 Once you've made your changes and are ready to have your code reviewed, you need to create a pull request for your branch.  You can do this by going to your branch on the Github site, and click the Pull Request button at the top of the list of files.
 
-You should add *at least* Olly as a reviewer, and ideally the other member of the team as well, so we all have an understanding of how things work.
+You should add ideally the other members of the team as well, so we all have an understanding of how things work.
 
 ### Rebasing a branch
 If a branch has been merged while you're still working on yours, you'll need to rebase your branch before creating a pull request, to bring it back up to speed with the main (`develop`) branch.
@@ -43,4 +43,4 @@ $   git rebase develop
 ```
 This will merge the changes to the `develop` branch into your branch, and reduce the chance of merge conflicts when your branch gets merged into `develop`.  
 
-It is possible, and indeed quite likely given the team size, that you will get file conflicts when you attempt to rebase - if this happens, talk to Olly and work through it together.
+It is possible, and indeed quite likely given the team size, that you will get file conflicts when you attempt to rebase.
